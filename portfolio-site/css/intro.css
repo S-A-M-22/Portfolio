@@ -1,0 +1,19 @@
+/* Opening screen: planet canvas, intro text, skills ticker, scroll hint */
+.wel{height:100vh;height:100svh;position:relative}
+.stage{--fg:#ebe6dc;--mut:#9b968b;--line:rgba(235,230,220,.16);--ac:#e2723b;position:relative;height:100%;overflow:hidden;color:var(--fg)}
+.stage::before{content:"";position:absolute;inset:0;z-index:-1;background:#000;-webkit-mask-image:linear-gradient(#000 calc(100% - 22vh),transparent);mask-image:linear-gradient(#000 calc(100% - 22vh),transparent)}
+#ec{position:absolute;inset:0;width:100%;height:100%;transform-origin:50% 0;will-change:transform,opacity}
+.intro{position:absolute;left:clamp(20px,4vw,56px);right:clamp(20px,4vw,56px);top:44%;max-width:760px;pointer-events:none}
+.intro>*{opacity:0;will-change:transform,opacity}
+.intro .k{display:block;font:italic 400 18px var(--serif);color:var(--mut);margin-bottom:6px}
+.intro .big{font:400 clamp(44px,7vw,84px)/.98 var(--serif);letter-spacing:-.02em;margin:0 0 20px}.intro .big em{font-style:italic;color:var(--ac)}
+.intro p{max-width:520px;color:#cfc9bd;font-size:clamp(16px,1.6vw,19px);margin-bottom:24px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}@media (max-height:760px){.intro{top:40%}.intro .big{font-size:clamp(44px,7vw,84px)}}
+.hintS{position:absolute;right:clamp(20px,4vw,56px);bottom:calc(24px + env(safe-area-inset-bottom,0px));font:400 13px var(--sans);color:var(--mut);text-align:right;pointer-events:none}
+.hintS::after{content:"";display:block;width:1px;height:24px;background:var(--mut);margin:8px 0 0 auto}
+.wt{position:absolute;left:clamp(20px,4vw,56px);right:clamp(20px,4vw,56px);bottom:calc(92px + env(safe-area-inset-bottom,0px));pointer-events:none}
+.tick{overflow:hidden;white-space:nowrap;padding:11px 0;border-block:1px solid var(--line)}
+.wt .tick{opacity:0;transform:translateY(10px);transition:opacity .8s ease,transform .8s ease}.wt .tick.on{opacity:1;transform:none}
+.tick div{display:inline-block;animation:mq 46s linear infinite}.tick:hover div{animation-play-state:paused}
+.tick span{font-size:14px;color:var(--fg)}.tick span::after{content:"/";margin:0 20px;color:var(--mut)}
+@keyframes mq{to{transform:translateX(-50%)}}

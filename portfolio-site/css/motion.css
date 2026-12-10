@@ -1,0 +1,2 @@
+/* Reduced motion */
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tick div{animation:none}*{transition:none!important}}

@@ -1,0 +1,10 @@
+/* Top navigation, theme toggle, moon icon */
+.nav{position:fixed;inset:0 0 auto;z-index:50;min-height:64px;padding:0 clamp(16px,3vw,40px);display:flex;align-items:center;gap:clamp(14px,2vw,28px);border-bottom:1px solid transparent;transition:background .2s,border-color .2s}
+.nav.solid{background:var(--bg);border-bottom-color:var(--line)}
+.nav.onspace{--fg:#ebe6dc;--line:rgba(235,230,220,.16);--bg:#0a0a0c}
+.logo{font:500 20px var(--serif);margin-right:auto}
+.links{display:flex;gap:clamp(14px,1.8vw,26px);font-size:14px}
+.links a{padding:4px 0;border-bottom:1px solid transparent}.links a:hover{border-color:var(--ac)}
+.tt{font:400 13px var(--sans);background:none;border:1px solid var(--line);color:var(--fg);padding:5px 10px;border-radius:2px;cursor:pointer}.tt:hover{border-color:var(--fg)}
+.mo{display:flex;align-items:center}
+@media (max-width:1000px){.nav{flex-wrap:wrap;row-gap:2px;padding-top:10px;padding-bottom:6px}.links{order:5;width:100%;overflow-x:auto;white-space:nowrap;gap:18px;padding-bottom:4px}}
