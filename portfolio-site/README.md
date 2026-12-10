@@ -1,6 +1,6 @@
 # Samiksha Aveg: portfolio
 
-A static, space-themed portfolio. No build step and nothing to install.
+A static, space-themed personal portfolio website.
 
 ## Structure
 
@@ -30,22 +30,9 @@ assets/
 tools/make-textures.py    rebuilds js/textures.js from assets/textures
 ```
 
-## Run locally
-Open `index.html` in a browser. The planet maps are embedded in `js/textures.js`, so it also works when opened straight from disk. A local server works too: `python3 -m http.server`.
-
-## Change the planet maps
-Replace the JPEGs in `assets/textures/` (keep the file names and aspect ratios), then run `python3 tools/make-textures.py`.
-
-## Day/night toggle
-The button is commented out in `index.html`. Uncomment it to bring the toggle back; the day theme styles are still in the CSS.
-
-## Deploy on GitHub Pages
-1. Push everything in this folder to a GitHub repository.
-2. Settings, Pages, Build and deployment: Deploy from a branch, `main`, `/ (root)`.
-3. The site appears at `https://<username>.github.io/<repository>/`.
 
 ## Licence
-- Code: MIT (see `LICENSE`).
+- Code: MIT.
 - Written content, résumé details and personal information: © Samiksha Aveg, all rights reserved.
 
 ## Third-party material
