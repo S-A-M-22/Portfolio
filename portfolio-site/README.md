@@ -1,6 +1,6 @@
 # Samiksha Aveg: portfolio
 
-A static, space-themed personal portfolio website.
+A static, space-themed, star trek inspired portfolio.
 
 ## Structure
 
@@ -30,9 +30,11 @@ assets/
 tools/make-textures.py    rebuilds js/textures.js from assets/textures
 ```
 
+## Day/night toggle
+The moon icon in the nav is the toggle: it shows tonight's moon phase in the dark theme and a sun in the light theme. The choice is saved in the browser.
 
 ## Licence
-- Code: MIT.
+- Code: MIT (see `LICENSE`).
 - Written content, résumé details and personal information: © Samiksha Aveg, all rights reserved.
 
 ## Third-party material
